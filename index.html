@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOTAL DE REGISTROS: 0</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-top">
+                <div class="logo-section">
+                    <div class="logo-icon">👨‍💻</div>
+                </div>
+                <div class="institute-info">
+                    <h1>TECNÓLOGO EM ANÁLISE E DESENVOLVIMENTO</h1>
+                    <p>Disciplina de Desenvolvimento Web II</p>
+                    <p>Prática Extra: Fundamentos de JavaScript</p>
+                </div>
+                <div class="ministry-logo">🏛️</div>
+            </div>
+            <h2 class="title">SISTEMA DE REGISTRO DE PESSOAS</h2>
+            <h3 id="totalRegistros">TOTAL DE REGISTROS: 0</h3>
+        </header>
+
+        <main>
+            <div class="content">
+                <div class="form-section">
+                    <form id="formRegistro">
+                        <div class="form-group">
+                            <label for="id">ID:</label>
+                            <input type="number" id="id" name="id" placeholder="14" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="nome">Nome:</label>
+                            <input type="text" id="nome" name="nome" placeholder="Gil Eduardo de Andrade" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="ocupacao">Ocupação:</label>
+                            <select id="ocupacao" name="ocupacao" required>
+                                <option value="">Selecione uma ocupação</option>
+                                <option value="Aluno">Aluno</option>
+                                <option value="Professor">Professor</option>
+                                <option value="Técnico">Técnico</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="horario">Horário:</label>
+                            <input type="time" id="horario" name="horario" required>
+                        </div>
+
+                        <button type="submit" class="btn-salvar">Salvar</button>
+                    </form>
+                </div>
+
+                <div class="chart-section">
+                    <div class="chart-container">
+                        <div class="chart-bar aluno">
+                            <div class="bar" style="width: 0%"></div>
+                            <span class="label">Aluno</span>
+                        </div>
+                        <div class="chart-bar professor">
+                            <div class="bar" style="width: 0%"></div>
+                            <span class="label">Professor</span>
+                        </div>
+                        <div class="chart-bar tecnico">
+                            <div class="bar" style="width: 0%"></div>
+                            <span class="label">Técnico</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="data-section">
+                <h3>Registros</h3>
+                <div id="listaRegistros" class="lista-registros">
+                    <p class="vazio">Nenhum registro ainda</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
